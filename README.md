@@ -2,7 +2,7 @@
 
 [Here is the documentation](https://3d-linear-wave-resistance.readthedocs.io/en/latest/)
 
-
+please note there is a nonlinear free surface wave resistance solver [here](https://github.com/LukeMcCulloch/3D-nonlinear-wave-resistance) - but it is unfinished!  There I need to update hull panels based on free surface panel heights, since they really move.
 
 ## tangential velocity 2
 ![](docs/vt2.png)
